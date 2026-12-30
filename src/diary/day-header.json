@@ -1,0 +1,111 @@
+{
+  "card": {
+    "log_id": "ledger_day_v2",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "width": {
+            "type": "match_parent"
+          },
+          "height": {
+            "type": "wrap_content"
+          },
+          "items": [
+            {
+              "type": "container",
+              "orientation": "horizontal",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "items": [
+                {
+                  "type": "text",
+                  "text": "@{jd_day_short_slash}",
+                  "text_color": "@{jd_day_chip_fg}",
+                  "font_size": 14,
+                  "font_size_unit": "sp",
+                  "font_weight": "bold",
+                  "font_family": "monospace",
+                  "text_alignment_horizontal": "left",
+                  "width": {
+                    "type": "wrap_content"
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_day_relative_weekday}",
+                  "text_color": "@{jd_day_accent}",
+                  "font_size": 12,
+                  "font_size_unit": "sp",
+                  "font_weight": "regular",
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left",
+                  "width": {
+                    "type": "wrap_content"
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  }
+                }
+              ],
+              "background": [
+                {
+                  "type": "solid",
+                  "color": "@{jd_day_chip_bg}"
+                }
+              ],
+              "paddings": {
+                "left": 16,
+                "right": 16,
+                "top": 7,
+                "bottom": 7
+              },
+              "item_spacing": 11,
+              "content_alignment_vertical": "center"
+            },
+            {
+              "type": "text",
+              "text": "@{jd_day_empty_text}",
+              "text_color": "@{jd_local_sub}",
+              "font_size": 13,
+              "font_size_unit": "sp",
+              "font_weight": "regular",
+              "font_family": "sans-serif",
+              "text_alignment_horizontal": "left",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "paddings": {
+                "left": 16,
+                "right": 16,
+                "top": 10,
+                "bottom": 10
+              },
+              "visibility": "@{jd_day_empty_visibility}"
+            }
+          ],
+          "actions": [
+            {
+              "log_id": "open_day",
+              "typed": {
+                "type": "custom"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

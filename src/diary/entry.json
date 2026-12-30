@@ -1,0 +1,115 @@
+{
+  "card": {
+    "log_id": "ledger_entry_v2",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "width": {
+            "type": "match_parent"
+          },
+          "height": {
+            "type": "wrap_content"
+          },
+          "items": [
+            {
+              "type": "container",
+              "orientation": "horizontal",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "items": [
+                {
+                  "type": "text",
+                  "text": "@{jd_entry_time}",
+                  "text_color": "@{jd_local_sub}",
+                  "font_size": 13,
+                  "font_size_unit": "sp",
+                  "font_weight": "regular",
+                  "font_family": "monospace",
+                  "text_alignment_horizontal": "left",
+                  "width": {
+                    "type": "fixed",
+                    "value": 56
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "visibility": "@{jd_time_visibility}"
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_entry_text}",
+                  "text_color": "@{jd_local_ink}",
+                  "font_size": 15,
+                  "font_size_unit": "sp",
+                  "font_weight": "regular",
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left",
+                  "width": {
+                    "type": "match_parent",
+                    "weight": 1
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "line_height": 23
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_entry_status}",
+                  "text_color": "@{jd_local_accent}",
+                  "font_size": 11,
+                  "font_size_unit": "sp",
+                  "font_weight": "regular",
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left",
+                  "width": {
+                    "type": "wrap_content"
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "visibility": "@{jd_status_visibility}",
+                  "margins": {
+                    "left": 8
+                  }
+                }
+              ],
+              "item_spacing": 0,
+              "paddings": {
+                "left": 16,
+                "right": 16,
+                "top": 7,
+                "bottom": 6
+              }
+            },
+            {
+              "type": "separator",
+              "delimiter_style": {
+                "color": "@{jd_local_line}"
+              },
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "margins": {
+                "left": 16,
+                "right": 16
+              },
+              "visibility": "@{jd_day_separator_visibility}"
+            }
+          ],
+          "paddings": {}
+        }
+      }
+    ]
+  }
+}
