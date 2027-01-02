@@ -4,8 +4,8 @@
   "name": "极简清单风格",
   "author": "JustDid",
   "description": "轻量清单布局、左侧时间与右侧日报正文，适合专注记录。不提供统计信息。",
-  "version": 3,
-  "displayVersion": "1.0.2",
+  "version": 4,
+  "displayVersion": "1.0.3",
   "minAppVersionCode": 8,
   "requiredCapabilities": [
     "diary.dynamic.v1",

@@ -5,7 +5,7 @@
 A lightweight list with clear time and diary text, with no invented statistics.
 
 - 主题 ID：justdid.list
-- 源码版本：1.0.2（修复今天无记录时的空态文字与日报正文列对齐；正式发布状态以 Releases 为准）
+- 源码版本：1.0.3（将“未同步”移到时间下方，拓宽正文；大字号可在左栏换行，正式发布状态以 Releases 为准）
 - 作者：JustDid
 - 兼容：支持 JustDid Android versionCode 8 及以上（公开 v1.3.0 起）。
 - 许可证：[Apache-2.0](LICENSE) · [声明](NOTICE) · [素材来源](assets-provenance.md)
